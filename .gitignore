@@ -1,0 +1,28 @@
+# Compiled class files
+target/
+
+# Maven
+.mvn/repository/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# Environment
+.env
+*.env.local
