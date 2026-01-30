@@ -1,0 +1,8 @@
+com/cache/HierarchicalCacheTest$WriteThroughPutOperations.class
+com/cache/HierarchicalCacheTest$InvalidateOperations.class
+com/cache/HierarchicalCacheTest$GetOperations.class
+com/cache/HierarchicalCacheTest$CacheConfigBuilderTest.class
+com/cache/HierarchicalCacheTest$WriteBehindPutOperations.class
+com/cache/HierarchicalCacheTest$StrategySwitching.class
+com/cache/HierarchicalCacheTest$InvalidationPutOperations.class
+com/cache/HierarchicalCacheTest.class
